@@ -5,12 +5,12 @@
 # (~/.android/debug.keystore), a mesma de todas as versões, para instalar por cima.
 # A versão (versionName/versionCode) fica em android/app/build.gradle.kts.
 # Uso (PowerShell, na raiz do repositório):
-#   wsl -e bash android/montar-apk.sh                  -> release-1.0/QuizBiblico.apk
+#   wsl -e bash android/montar-apk.sh                  -> release-1.1/QuizBiblico.apk
 #   wsl -e bash android/montar-apk.sh pasta nome.apk   -> pasta/nome.apk
 set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"  # raiz do repositório
 COPIA="$HOME/kc-quiz-celular-apk"
-SAIDA="$RAIZ/${1:-release-1.0}"
+SAIDA="$RAIZ/${1:-release-1.1}"
 NOME="${2:-QuizBiblico.apk}"
 SDK="${ANDROID_SDK:-$HOME/android-sdk}"
 

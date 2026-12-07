@@ -43,6 +43,6 @@ foreach ($forma in 'quadrado', 'redondo') {
   }
   $grande.Dispose()
 }
-$capt = Join-Path $app 'release-1.0\_capturas'
+$capt = Join-Path $app 'release-1.1\_capturas'
 New-Item -ItemType Directory -Force $capt | Out-Null
 Copy-Item (Join-Path $tmp 'quadrado-512.png') (Join-Path $capt '00-icone-512.png') -Force

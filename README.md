@@ -67,7 +67,7 @@ wsl -e sh -c "python3 -B ferramentas/gerar_dados_ui.py && python3 -B ferramentas
 wsl -e bash android/montar-apk.sh
 ```
 
-O primeiro comando tem que terminar com `RESULTADO: OK, iguais`. O segundo gera `release-1.0/QuizBiblico.apk`
+O primeiro comando tem que terminar com `RESULTADO: OK, iguais`. O segundo gera `release-1.1/QuizBiblico.apk`
 (fora do git), assinado com a chave debug padrão do Android SDK, e mostra a conferência (`apksigner`, `aapt`) e o SHA-256.
 
 - Ícones: `powershell -ExecutionPolicy Bypass -File ferramentas\gerar-icones.ps1` (desenho em `ui/icone.svg`, precisa do Edge).
